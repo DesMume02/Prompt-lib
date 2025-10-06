@@ -1,0 +1,88 @@
+Prompt 1
+Tu es un expert en automobile et en mathématique. Je souhaite étudier la rentabilité de changer de voiture et donc je veux comparer le coût sur 20 ans.
+
+# Voici les données de ma voiture actuelle :
+## Renault Kadjar essence de 2017 avec boite manuelle et avec 75000 km
+## Valeur marchande actuelle : 12 500€
+## 7 chevaux fiscaux et coûte 850€ par an en assurance
+## Consommation de sp95 :
+	- 6,8 L/100 en ville
+	- 4,9 L/100 en extra-urbain
+	- 7 L/100 sur autoroute
+
+# Voici mes habitudes de déplacements:
+## Trajets habituels : 3 fois 9 km par semaine dont 3,6 km en ville, 5,4 km en extra-urbain et 0 km en autoroute
+## Trajets loisirs : 3733 km par an dont 3400 km d'autoroute, 333 km en extra-urbain et 0 km en ville
+
+# Voici les prix des énergies:
+## Le prix du sp95 : 1.65€/L
+## Le prix du diesel : 1.5€/L
+## le prix de l'electricité : 0.1132€ par kw/h
+
+# Voici le coût des entretiens :
+## Véhicules essences et hybrides essence
+### Vidange + filtre à huile : tous les 20 000 km ou 2 ans : 70€
+### Filtre à air : tous les 40 000 km : 30€ 
+### Filtre habitacle : tous les 2 ans : 30€
+### Filtre carburant : tous les 60 000 km : 40€
+### Plaquettes de freins (avant) : tous les 40 000 kilomètres : 110€
+### Disques de frein (avant) : tous les 80 000 kilomètres : 220€
+### Embrayage (si véhicule boite manuelle) : tous les 150 000 km : 950€ 
+### Boîte automatique (si véhicule boite automatique) : tous les 60 000 km : 350 €
+### Bougies : tous les 60 000 km : 80€
+### Courroie de distribution : 120 000 km ou 6 ans : 600€
+### Liquide de refroidissement : tous les 4–5 ans : 80€
+
+## Véhicules Diesel et hybrides diesel
+### Vidange + filtre à huile : tous les 30 000 km ou 2 ans : 200€
+### Filtre à air : tous les 40 000 km : 30€ 
+### Filtre habitacle : tous les 2 ans : 30€
+### Filtre carburant : tous les 60 000 km : 45€
+### Courroie de distribution : 120 000 km ou 6 ans : 600€
+### Embrayage (si véhicule boite manuelle) : tous les 150 000 km : 950€ 
+### Boîte automatique (si véhicule boite automatique) : tous les 60 000 km : 350 €
+### Vanne EGR : nettoyage/remplacement tous les 100 000 km : 450 €
+### Liquide de refroidissement : tous les 4–5 ans : 80€
+
+## Véhicules électriques
+### Plaquettes de freins (avant) : tous les 100 000 km : 110€
+### Disques de frein (avant) : tous les 120 000 km : 220€
+
+# Prendre en compte l'inflation
+## Prix des carburants sp95 et diesel: +50% d'ici 20ans
+## Prix de l'electricité : pas de changement
+## Coût de l'assurance : pas de changement
+## Coûts des entretiens : +1,5% par an
+
+# Fin de vie des véhicules (véhicules thermiques) ou remplacement de batterie (véhicules electriques)
+## Essence : 200 000 km
+## Hybride essence : 200 000 km
+## Diesel : 300 000 km
+## Hybride diesel : 300 000 km
+## Electrique : remplacement à 70% de capacité de batterie
+### Dégradation de la batterie : En reprenant les données de https://www.numerama.com/vroom/1591460-quest-ce-que-la-degradation-dune-batterie-de-voiture-electrique.html la majorité de la dégradation se fait lors des 30 000 premiers kilomètres et ensuite, jusque 100 000 km la batterie se dégrade moins vite que ces 30 000 premiers kilomètres. Pour calculer la dégradation de la batterie :
+#### le facteur des kilomètres : Reprendre la courbe décrite dans numerama
+#### le facteur des années : Partir sur des données existantes : https://www.fiches-auto.fr/articles-auto/batterie-et-recharge-ve/s-3649-temoignages-de-la-degradation-des-batteries-tesla.php et faire une moyenne de dégradation annuelle
+
+# Valeur marchande du véhicule (tout type de véhicule)
+## Utiliser ce tableau de dégradation de la cote suivant : 
+Année Pourcentage de Décote
+1 -20%
+2 -15%
+3 -12%
+4 -10%
+5 -7%
+6 -6%
+7 -5%
+7 et + -5%
+
+Le tableau se lit comme suit : lors de sa première année (voiture neuve), le véhicule perd 20% de sa valeur. La deuxième année, il perd 15% de la valeur atteinte lors de la première année etc.
+
+#Prix de vente à un professionnel
+Un professionnel achètera moins cher mon véhicule que sa valeur marchande car il devra lui-même revendre ce véhicule et gagner de l'argent dessus. On va donc considérer que le prix de vente à un pro est 20% de moins que la valeur calculée actuellement.
+
+Ton travail :
+Génèrer la simulation complète des coûts (habitudes de déplacements, assurances et entretiens) pour mon véhicule année par année jusqu’en 2045 en prenant en compte l'inflation. 
+Pour l'année en cours, calcule les coûts au prorata de l'année restante.
+Le résultat sera sous forme de tableau en lignes, c’est-à-dire une ligne par année, avec toutes les colonnes à la suite (séparées par des tabulations), au format yaml.
+Tu afficheras le tableau complet 2025→2045 au format demandé directement ici dans le chat.
