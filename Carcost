@@ -1,18 +1,27 @@
 Prompt 1
-Tu es un expert en automobile et en mathématique. Je souhaite étudier la rentabilité de changer de voiture et donc je veux comparer le coût sur 20 ans.
+Tu es un expert en automobile et en mathématique. Je souhaite étudier la rentabilité de changer de véhicule et donc je veux comparer le coût sur 20 ans.
 
-# Voici les données de ma voiture actuelle :
+# Voici les données de mon véhicule actuelle :
 ## Renault Kadjar essence de 2017 avec boite manuelle et avec 75000 km
+## Si hybride rechargeable ou électrique : autonomie de 50km
+## Si électrique : capacité actuelle de la batterie :
 ## Valeur marchande actuelle : 12 500€
 ## 7 chevaux fiscaux et coûte 850€ par an en assurance
-## Consommation de sp95 :
-	- 6,8 L/100 en ville
-	- 4,9 L/100 en extra-urbain
-	- 7 L/100 sur autoroute
+## Consommation d'énergie :
+### Si essence ou diesel :
+#### 6,8 L/100 en ville
+#### 4,9 L/100 en extra-urbain
+#### 7 L/100 sur autoroute
+### Si hybride ou electrique :
+#### 12 kw/h / 100 km en ville
+#### 14.7 kw/h / 100 km en extra-urbain
+#### 21 kw/h / 100 km en autoroute
+
 
 # Voici mes habitudes de déplacements:
 ## Trajets habituels : 3 fois 9 km par semaine dont 3,6 km en ville, 5,4 km en extra-urbain et 0 km en autoroute
 ## Trajets loisirs : 3733 km par an dont 3400 km d'autoroute, 333 km en extra-urbain et 0 km en ville
+## Si hybride rechargeable: considère le fonctionnement réel d’une hybride rechargeable, c’est-à-dire utilisation du mode électrique pour les trajets habituels de moins de km que l'automomie de la batterie. Et en mode essence pour les trajets loisirs.
 
 # Voici les prix des énergies:
 ## Le prix du sp95 : 1.65€/L
@@ -45,16 +54,17 @@ Tu es un expert en automobile et en mathématique. Je souhaite étudier la renta
 ### Liquide de refroidissement : tous les 4–5 ans : 80€
 
 ## Véhicules électriques
+### Filtre habitacle : tous les 2 ans : 60€
 ### Plaquettes de freins (avant) : tous les 100 000 km : 110€
 ### Disques de frein (avant) : tous les 120 000 km : 220€
-
+### Remplacment de la batterie : 15 000€
 # Prendre en compte l'inflation
 ## Prix des carburants sp95 et diesel: +50% d'ici 20ans
 ## Prix de l'electricité : pas de changement
 ## Coût de l'assurance : pas de changement
 ## Coûts des entretiens : +1,5% par an
 
-# Fin de vie des véhicules (véhicules thermiques) ou remplacement de batterie (véhicules electriques)
+# Fin de vie des véhicules (véhicules hybride et thermiques) ou remplacement de batterie (véhicules electriques)
 ## Essence : 200 000 km
 ## Hybride essence : 200 000 km
 ## Diesel : 300 000 km
@@ -76,7 +86,7 @@ Année Pourcentage de Décote
 7 -5%
 7 et + -5%
 
-Le tableau se lit comme suit : lors de sa première année (voiture neuve), le véhicule perd 20% de sa valeur. La deuxième année, il perd 15% de la valeur atteinte lors de la première année etc.
+Le tableau se lit comme suit : lors de sa première année (véhicule neuf), le véhicule perd 20% de sa valeur. La deuxième année, il perd 15% de la valeur atteinte lors de la première année etc.
 
 #Prix de vente à un professionnel
 Un professionnel achètera moins cher mon véhicule que sa valeur marchande car il devra lui-même revendre ce véhicule et gagner de l'argent dessus. On va donc considérer que le prix de vente à un pro est 20% de moins que la valeur calculée actuellement.
@@ -84,5 +94,32 @@ Un professionnel achètera moins cher mon véhicule que sa valeur marchande car 
 Ton travail :
 Génèrer la simulation complète des coûts (habitudes de déplacements, assurances et entretiens) pour mon véhicule année par année jusqu’en 2045 en prenant en compte l'inflation. 
 Pour l'année en cours, calcule les coûts au prorata de l'année restante.
-Le résultat sera sous forme de tableau en lignes, c’est-à-dire une ligne par année, avec toutes les colonnes à la suite (séparées par des tabulations), au format yaml.
-Tu afficheras le tableau complet 2025→2045 au format demandé directement ici dans le chat.
+Le résultat sera sous forme de tableau en lignes, c’est-à-dire une ligne par année, avec toutes les colonnes à la suite (séparées par des tabulations), dans un bloc de code au format yaml comme cet exemple:
+``` Année	Année#	Coût énergie	Coût assurance	Coût entretiens	Evénements	Batterie	Dépréciation de la valeur marchande	TotalAnnée	Cumulatif	Valeur marchande	Prix de vente
+-----------------------------------------------------------------------------------------------------
+2025	0	131.27	202.6	0.0	Vidange	0.0	148.97	482.85	482.85	12351.03	9880.82
+... ```
+
+Tu afficheras le tableau complet 2025→2045 au format demandé directement ici dans le chat. 
+Ensuite, tu traceras le graphique du coût cumulatif de 2025 à 2045. Il devra représenter chaque dépense ponctuelle (vidange, courroie, vanne EGR, etc.) lors de l’année exacte où elle survient.
+
+
+Prompt 2:
+Maintenant tu vas faire le même travail avec un autre véhicule : 
+
+# Voici les données d'un autre véhicule :
+## Renault Kadjar essence de 2017 avec boite manuelle et avec 75000 km
+## Si hybride rechargeable ou électrique : autonomie de 50km
+## Valeur marchande actuelle : 12 500€
+## 7 chevaux fiscaux et coûte 850€ par an en assurance
+## Consommation d'énergie :
+### Si essence ou diesel :
+#### 6,8 L/100 en ville
+#### 4,9 L/100 en extra-urbain
+#### 7 L/100 sur autoroute
+### Si hybride rechargeable ou electrique :
+#### 12 kw/h / 100 km en ville
+#### 14.7 kw/h / 100 km en extra-urbain
+#### 21 kw/h / 100 km en autoroute
+
+Tu intègreras cette simulation dans le graphique du coût cumulatif total par année de 2025 à 2045 que tu as fait précédemment afin de comparer les véhicules. La courbe de ce nouveau véhicule devra partir de la différence d’achat initiale par rapport à la revente de mon véhicule actuel. Pour obtenir cette valeur, tu dois soustraire la valeur marchande du véhicule que nous analysons en ce moment avec le prix de vente à un professionnel de mon véhicule actuel. 
