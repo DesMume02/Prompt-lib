@@ -2,8 +2,8 @@ Prompt 1
 Tu es un expert en automobile et en mathématique. Je souhaite étudier la rentabilité de changer de véhicule et donc je veux comparer le coût sur 20 ans.
 
 # Voici les données de mon véhicule actuelle :
-## Renault Kadjar essence de 2017 avec boite manuelle et avec 75000 km
-## Si hybride rechargeable ou électrique : autonomie de 50km
+## Renault Kadjar essence de 2017 avec boite manuelle et avec 75 000 kilomètres
+## Si hybride rechargeable ou électrique : autonomie de 50 kilomètres
 ## Si électrique : capacité actuelle de la batterie :
 ## Valeur marchande actuelle : 12 500€
 ## 7 chevaux fiscaux et coûte 850€ par an en assurance
@@ -13,50 +13,51 @@ Tu es un expert en automobile et en mathématique. Je souhaite étudier la renta
 #### 4,9 L/100 en extra-urbain
 #### 7 L/100 sur autoroute
 ### Si hybride ou electrique :
-#### 12 kw/h / 100 km en ville
-#### 14.7 kw/h / 100 km en extra-urbain
-#### 21 kw/h / 100 km en autoroute
+#### 12 kw/h / 100 kilomètres en ville
+#### 14,7 kw/h / 100 kilomètres en extra-urbain
+#### 21 kw/h / 100 kilomètres en autoroute
 
 
 # Voici mes habitudes de déplacements:
-## Trajets habituels : 3 fois 9 km par semaine dont 3,6 km en ville, 5,4 km en extra-urbain et 0 km en autoroute
-## Trajets loisirs : 3733 km par an dont 3400 km d'autoroute, 333 km en extra-urbain et 0 km en ville
-## Si hybride rechargeable: considère le fonctionnement réel d’une hybride rechargeable, c’est-à-dire utilisation du mode électrique pour les trajets habituels de moins de km que l'automomie de la batterie. Et en mode essence pour les trajets loisirs.
+## Trajets habituels : 3 fois 9 kilomètres par semaine dont chaque trajet de 9 kilomètres contient 3,6 kilomètres en ville, 5,4 kilomètres en extra-urbain et 0 kilomètres en autoroute
+## Trajets loisirs : 3 733 kilomètres par an dont 3 400 kilomètres d'autoroute, 333 kilomètres en extra-urbain et 0 kilomètres en ville
+## Si hybride rechargeable: considère le fonctionnement réel d’une hybride rechargeable, c’est-à-dire utilisation du mode électrique pour les trajets habituels de moins de kilomètres que l'automomie de la batterie. Et en mode essence pour les trajets loisirs.
 
 # Voici les prix des énergies:
-## Le prix du sp95 : 1.65€/L
-## Le prix du diesel : 1.5€/L
-## le prix de l'electricité : 0.1132€ par kw/h
+## Le prix du sp95 : 1,65€/L
+## Le prix du diesel : 1,5€/L
+## Le prix du SuperEthanol E85 : 0,85€ / L
+## le prix de l'electricité : 0,1132€ par kw/h
 
 # Voici le coût des entretiens :
 ## Véhicules essences et hybrides essence
-### Vidange + filtre à huile : tous les 20 000 km ou 2 ans : 70€
-### Filtre à air : tous les 40 000 km : 30€ 
+### Vidange et filtre à huile : tous les 20 000 kilomètres ou 2 ans : 70€
+### Filtre à air : tous les 40 000 kilomètres : 30€ 
 ### Filtre habitacle : tous les 2 ans : 30€
-### Filtre carburant : tous les 60 000 km : 40€
+### Filtre carburant : tous les 60 000 kilomètres : 40€
 ### Plaquettes de freins (avant) : tous les 40 000 kilomètres : 110€
 ### Disques de frein (avant) : tous les 80 000 kilomètres : 220€
-### Embrayage (si véhicule boite manuelle) : tous les 150 000 km : 950€ 
-### Boîte automatique (si véhicule boite automatique) : tous les 60 000 km : 350 €
-### Bougies : tous les 60 000 km : 80€
-### Courroie de distribution : 120 000 km ou 6 ans : 600€
-### Liquide de refroidissement : tous les 4–5 ans : 80€
+### Embrayage (si véhicule boite manuelle) : tous les 150 000 kilomètres : 950€ 
+### Boîte automatique (si véhicule boite automatique) : tous les 60 000 kilomètres : 350 €
+### Bougies : tous les 60 000 kilomètres : 80€
+### Courroie de distribution : 120 000 kilomètres ou 6 ans : 600€
+### Liquide de refroidissement : tous les 4,5 ans : 80€
 
 ## Véhicules Diesel et hybrides diesel
-### Vidange + filtre à huile : tous les 30 000 km ou 2 ans : 200€
-### Filtre à air : tous les 40 000 km : 30€ 
+### Vidange et filtre à huile : tous les 30 000 kilomètres ou 2 ans : 200€
+### Filtre à air : tous les 40 000 kilomètres : 30€ 
 ### Filtre habitacle : tous les 2 ans : 30€
-### Filtre carburant : tous les 60 000 km : 45€
-### Courroie de distribution : 120 000 km ou 6 ans : 600€
-### Embrayage (si véhicule boite manuelle) : tous les 150 000 km : 950€ 
-### Boîte automatique (si véhicule boite automatique) : tous les 60 000 km : 350 €
-### Vanne EGR : nettoyage/remplacement tous les 100 000 km : 450 €
-### Liquide de refroidissement : tous les 4–5 ans : 80€
+### Filtre carburant : tous les 60 000 kilomètres : 45€
+### Courroie de distribution : 120 000 kilomètres ou 6 ans : 600€
+### Embrayage (si véhicule boite manuelle) : tous les 150 000 kilomètres : 950€ 
+### Boîte automatique (si véhicule boite automatique) : tous les 60 000 kilomètres : 350 €
+### Vanne EGR : nettoyage/remplacement tous les 100 000 kilomètres : 450 €
+### Liquide de refroidissement : tous les 4,5 ans : 80€
 
 ## Véhicules électriques
 ### Filtre habitacle : tous les 2 ans : 60€
-### Plaquettes de freins (avant) : tous les 100 000 km : 110€
-### Disques de frein (avant) : tous les 120 000 km : 220€
+### Plaquettes de freins (avant) : tous les 100 000 kilomètres : 110€
+### Disques de frein (avant) : tous les 120 000 kilomètres : 220€
 ### Remplacment de la batterie : 15 000€
 # Prendre en compte l'inflation
 ## Prix des carburants sp95 et diesel: +50% d'ici 20ans
@@ -65,12 +66,12 @@ Tu es un expert en automobile et en mathématique. Je souhaite étudier la renta
 ## Coûts des entretiens : +1,5% par an
 
 # Fin de vie des véhicules (véhicules hybride et thermiques) ou remplacement de batterie (véhicules electriques)
-## Essence : 200 000 km
-## Hybride essence : 200 000 km
-## Diesel : 300 000 km
-## Hybride diesel : 300 000 km
+## Essence : 200 000 kilomètres
+## Hybride essence : 200 000 kilomètres
+## Diesel : 300 000 kilomètres
+## Hybride diesel : 300 000 kilomètres
 ## Electrique : remplacement à 70% de capacité de batterie
-### Dégradation de la batterie : En reprenant les données de https://www.numerama.com/vroom/1591460-quest-ce-que-la-degradation-dune-batterie-de-voiture-electrique.html la majorité de la dégradation se fait lors des 30 000 premiers kilomètres et ensuite, jusque 100 000 km la batterie se dégrade moins vite que ces 30 000 premiers kilomètres. Pour calculer la dégradation de la batterie :
+### Dégradation de la batterie : En reprenant les données de https://www.numerama.com/vroom/1591460-quest-ce-que-la-degradation-dune-batterie-de-voiture-electrique.html la majorité de la dégradation se fait lors des 30 000 premiers kilomètres et ensuite, jusque 100 000 kilomètres la batterie se dégrade moins vite que ces 30 000 premiers kilomètres. Pour calculer la dégradation de la batterie :
 #### le facteur des kilomètres : Reprendre la courbe décrite dans numerama
 #### le facteur des années : Partir sur des données existantes : https://www.fiches-auto.fr/articles-auto/batterie-et-recharge-ve/s-3649-temoignages-de-la-degradation-des-batteries-tesla.php et faire une moyenne de dégradation annuelle
 
@@ -108,8 +109,9 @@ Prompt 2:
 Maintenant tu vas faire le même travail avec un autre véhicule : 
 
 # Voici les données d'un autre véhicule :
-## Renault Kadjar essence de 2017 avec boite manuelle et avec 75000 km
-## Si hybride rechargeable ou électrique : autonomie de 50km
+## Renault Kadjar essence de 2017 avec boite manuelle et avec 75000 kilomètres
+## Si hybride rechargeable ou électrique : autonomie de 50kilomètres
+## Si électrique : capacité actuelle de la batterie :
 ## Valeur marchande actuelle : 12 500€
 ## 7 chevaux fiscaux et coûte 850€ par an en assurance
 ## Consommation d'énergie :
@@ -118,8 +120,8 @@ Maintenant tu vas faire le même travail avec un autre véhicule :
 #### 4,9 L/100 en extra-urbain
 #### 7 L/100 sur autoroute
 ### Si hybride rechargeable ou electrique :
-#### 12 kw/h / 100 km en ville
-#### 14.7 kw/h / 100 km en extra-urbain
-#### 21 kw/h / 100 km en autoroute
+#### 12 kw/h / 100 kilomètres en ville
+#### 14,7 kw/h / 100 kilomètres en extra-urbain
+#### 21 kw/h / 100 kilomètres en autoroute
 
 Tu intègreras cette simulation dans le graphique du coût cumulatif total par année de 2025 à 2045 que tu as fait précédemment afin de comparer les véhicules. La courbe de ce nouveau véhicule devra partir de la différence d’achat initiale par rapport à la revente de mon véhicule actuel. Pour obtenir cette valeur, tu dois soustraire la valeur marchande du véhicule que nous analysons en ce moment avec le prix de vente à un professionnel de mon véhicule actuel. 
